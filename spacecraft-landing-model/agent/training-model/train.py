@@ -85,7 +85,7 @@ for episode in range(episodes):
     # ── Classify outcome ──
     if terminal_reward is not None and terminal_reward > 500:
         recent_outcomes.append('success')
-        x, y, vx, vy, angle, ang_vel, fuel = state
+        x, y, vx, vy, angle, ang_vel, fuel = next_state
         landing_velocities.append(abs(vy))
         fuel_remaining.append(fuel)
     elif terminal_reward is not None and terminal_reward < -400:

@@ -631,8 +631,7 @@ World → Screen:
 | Overall avg reward | −209.15 (includes early random exploration) |
 | Overall reward std dev | 633.08 |
 | Avg landing velocity `\|vy\|` | 1.00 m/s |
-| Avg fuel remaining | 100.0 units |
-
+| Avg fuel remaining | ~40–60 units 
 ### Training Progression
 
 | Episode | Success Rate | Phase |
